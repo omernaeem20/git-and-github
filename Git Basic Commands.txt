@@ -1,0 +1,12 @@
+Git --version
+Git status
+Git init
+Git add
+Git commit
+Git branch
+Git config
+Git merge
+
+Git U (untracked) working way
+git add (staging tracking)
+git rm --cached <file>..." to unstage
